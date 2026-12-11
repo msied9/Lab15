@@ -1,0 +1,7 @@
+bank
+client
+*.o
+*.d
+*.log
+*.zip
+*:Zone.Identifier
